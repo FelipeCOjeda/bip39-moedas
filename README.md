@@ -1,6 +1,7 @@
 # BIP39 com Moedas
 
 Gere seeds BIP39 seguras usando uma moeda comum. Cara ou coroa — o método mais puro de aleatoriedade. Suporte a 10 idiomas.
+Tutorial https://youtu.be/3Qm-JMeDtus
 
 ## Por que usar moedas?
 
